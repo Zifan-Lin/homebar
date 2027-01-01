@@ -160,6 +160,27 @@
     color: rgba(243,223,168,0.8);
   }
 
+  /* New Year's Eve: a gold dial against the midnight sky */
+  .swatch-nye {
+    background: radial-gradient(ellipse at 72% 145%, #397083, #13324F 48%, #081426);
+  }
+  .swatch-nye::after {
+    content: "";
+    position: absolute;
+    right: 10%;
+    top: 10px;
+    width: 92px;
+    height: 92px;
+    border: 3px double #E3BD78;
+    border-radius: 50%;
+    background:
+      linear-gradient(90deg, transparent 49%, #FEE9B6 49% 51%, transparent 51%) top center / 100% 50% no-repeat,
+      linear-gradient(45deg, transparent 48%, #FEE9B6 48% 52%, transparent 52%) 25% 25% / 34% 34% no-repeat,
+      radial-gradient(circle, #E3BD78 3px, #0A1B30 4px 36px, transparent 37px),
+      repeating-conic-gradient(#E3BD78 0 1deg, transparent 1deg 6deg);
+  }
+  .swatch-nye .swatch-label { color: #F8DEAA; }
+
   /* Placeholder swatches for future themes */
   .swatch-beach {
     background: linear-gradient(135deg, #8EC5D6 0%, #D4A96A 100%);
@@ -436,11 +457,29 @@
 
   <!-- ── Event menus ── -->
   <div class="section-header">
-    <span class="section-title">Past Events</span>
-    <span class="section-count">2 events</span>
+    <span class="section-title">Event Collection</span>
+    <span class="section-count">3 events</span>
   </div>
 
   <div class="event-grid">
+
+    <a href="nye-bar-menu.html" class="event-card">
+      <div class="card-swatch swatch-nye">
+        <span class="swatch-label">New Year’s Eve</span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="card-date">December 2026</span>
+          <span class="card-vol">Vol. III</span>
+        </div>
+        <div class="card-name">The Midnight Hour</div>
+        <div class="card-desc">
+          Fireworks over the city, twelve New Year’s Eve specials and four house classics.
+          A Chinese menu with two alcohol-free drinks.
+        </div>
+        <div class="card-cta">Open menu</div>
+      </div>
+    </a>
 
     <a href="mid-autumn-bar-menu.html" class="event-card">
       <div class="card-swatch swatch-midautumn">
